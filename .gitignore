@@ -1,0 +1,21 @@
+/**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+
+# env
+.env
+.env.*
+!.env.example
+
+# outputs / large files
+pipeline/out/
+data/
+*.csv
+*.step
+*.stp
+
+# python caches
+__pycache__/
+*.pyc
